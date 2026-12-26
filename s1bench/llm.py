@@ -28,7 +28,7 @@ class LLM:
 
     def prompt(self, text):
         if self.tokenizer.chat_template is None:
-            return text + "\n\nCevap:"
+            return self.tokenizer.bos_token + text + "\n\nCevap:"
         messages = [{"role": "user", "content": text}]
         return self.tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True, enable_thinking=False)
 

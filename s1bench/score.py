@@ -13,7 +13,8 @@ GROUPS = {
     "open_decision": ["d3", "pusula", "tau-4b", "turnike-jev-4b", "metask-jev-4b", "ufakzeka-karar", "laya-multilingual", "laya-tr"],
     "general_llm": ["gemma-4-31b", "gemma-4-12b", "gemma-4-e4b", "qwen3.5-397b-a17b", "qwen3.8-27b", "qwen3.5-35b-a3b", "qwen3.5-9b",
                     "qwen3.5-4b", "deepseek-v4-flash", "eurollm-9b"],
-    "turkish_llm": ["trendyol-asure-12b", "turkish-gemma-9b", "kizagan-e4b", "mecellem-qwen3-4b", "kumru-2b"],
+    "turkish_llm": ["trendyol-asure-12b", "turkish-gemma-9b", "kizagan-e4b", "mecellem-qwen3-4b", "kumru-2b", "bilge-9b-base",
+                    "bilge-gemma3-27b-translate"],
 }
 SYSTEMS = [model for models in GROUPS.values() for model in models]
 GROUP_OF = {model: group for group, models in GROUPS.items() for model in models}

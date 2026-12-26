@@ -60,6 +60,7 @@ Test split. Accuracy (%) on the 25 main tasks and on those of each area, raw log
 | d3 | 81.6 | 0.46 | 94.5 | 66.3 | 92.5 | 63.1 | 86.3 | 88.9 | 90.7 | 84.6 | 84.7 |
 | Pusula 2.0 | 81.1 | 0.52 | 94.7 | 67.0 | 93.0 | 59.1 | 85.6 | 88.8 | 90.8 | 84.2 | 84.2 |
 | Gemma 4 31B | 79.1 | 3.04 | 93.3 | 60.9 | 93.2 | 58.9 | 81.4 | 87.3 | 90.5 | 82.2 | 83.7 |
+| vistalab-system-one-bilge-27b | 78.9 | 0.54 | 93.5 | 65.9 | 92.3 | 58.9 | 82.5 | 89.8 | 86.8 | 81.0 | 76.9 |
 | Jev | 77.6 | 0.58 | 91.7 | 62.4 | 90.6 | 51.2 | 81.7 | 87.3 | 86.8 | 78.9 | 86.9 |
 | vistalab-system-one-12b | 77.6 | 0.59 | 93.5 | 65.0 | 92.9 | 54.5 | 83.3 | 89.3 | 82.0 | 80.4 | 74.1 |
 | Qwen3.5 397B-A17B (4-bit) | 77.5 | 0.83 | 92.3 | 58.3 | 89.5 | 57.7 | 80.8 | 86.8 | 89.3 | 80.1 | 84.4 |
@@ -70,7 +71,9 @@ Test split. Accuracy (%) on the 25 main tasks and on those of each area, raw log
 | vistalab-system-one-e4b | 75.4 | 0.62 | 93.2 | 63.3 | 92.1 | 57.5 | 79.5 | 89.7 | 76.6 | 76.3 | 66.4 |
 | Qwen3.5 35B-A3B | 74.1 | 0.75 | 90.1 | 59.8 | 82.2 | 52.9 | 76.2 | 86.0 | 86.0 | 75.9 | 79.3 |
 | DeepSeek-V4-Flash | 74.0 | 1.13 | 90.1 | 62.4 | 83.6 | 56.3 | 76.8 | 86.3 | 85.7 | 73.4 | 73.8 |
+| Bilge-gemma3-27b-translate | 73.3 | 0.69 | 92.2 | 62.3 | 77.0 | 47.5 | 76.2 | 87.0 | 88.8 | 77.7 | 74.3 |
 | turnike-jev-4b | 71.9 | 0.68 | 92.5 | 59.4 | 90.1 | 50.4 | 77.7 | 87.3 | 71.5 | 73.4 | 61.9 |
+| vistalab-system-one-bilge-9b | 71.6 | 0.70 | 90.3 | 59.6 | 89.7 | 49.2 | 79.6 | 87.4 | 72.6 | 73.8 | 59.5 |
 | Qwen3.5 9B | 70.6 | 0.80 | 87.1 | 54.5 | 80.6 | 56.4 | 77.7 | 84.2 | 76.7 | 70.1 | 70.5 |
 | Trendyol LLM Asure 12B | 70.2 | 0.84 | 90.3 | 62.1 | 71.6 | 39.7 | 77.8 | 87.1 | 82.9 | 75.3 | 67.5 |
 | Metask Jev 4B | 69.7 | 1.03 | 89.8 | 53.6 | 91.4 | 55.1 | 74.8 | 78.9 | 74.4 | 68.1 | 62.1 |
@@ -79,6 +82,7 @@ Test split. Accuracy (%) on the 25 main tasks and on those of each area, raw log
 | Qwen3.5 4B | 65.9 | 0.96 | 85.3 | 49.9 | 67.7 | 52.1 | 78.9 | 82.9 | 64.1 | 67.9 | 63.8 |
 | EuroLLM 9B | 61.4 | 1.06 | 84.2 | 52.0 | 71.2 | 43.0 | 65.1 | 84.2 | 73.6 | 60.1 | 47.9 |
 | Kızagan E4B | 60.3 | 1.21 | 85.1 | 46.3 | 71.2 | 38.8 | 72.6 | 76.2 | 65.3 | 63.9 | 46.2 |
+| Bilge-9B-base | 53.2 | 1.17 | 78.6 | 48.9 | 25.8 | 35.5 | 65.0 | 76.9 | 56.2 | 58.3 | 54.2 |
 | Laya-TR | 48.8 | 1.80 | 60.8 | 27.9 | 80.8 | 57.3 | 55.6 | 56.6 | 50.2 | 39.0 | 34.6 |
 | ufakzeka-karar | 46.0 | 1.16 | 59.1 | 31.3 | 73.4 | 48.9 | 61.2 | 53.7 | 47.8 | 37.1 | 25.0 |
 | Laya (multilingual) | 45.9 | 1.66 | 67.8 | 30.3 | 53.9 | 43.1 | 59.4 | 67.5 | 49.2 | 44.6 | 24.3 |
@@ -94,7 +98,7 @@ Test split. Accuracy (%) on the 25 main tasks and on those of each area, raw log
   lists MASSIVE, OffensEval 2020, MiDe22, FACTurk and WebFAQ among its training sets. turnike-jev-4b's card says it was
   trained on the training splits of 16 of the 22 jev-bench tasks, whose test splits make up jev-bench-tr, and that test
   sets were used to choose the model.
-- The two vistalab-system-one models are ours. They were not trained on any benchmark question; for a few tasks they
+- The vistalab-system-one models are ours. They were not trained on any benchmark question; for a few tasks they
   were trained on other splits of the same datasets or on other texts from the same sources. A check found none of the
   benchmark's dev and test texts in their training data.
 - Small differences should be read with care: two training runs of the same 12B recipe scored 77.6 and 78.1.
